@@ -11,3 +11,6 @@ terraform.tfvars
 __pycache__/
 *.pyc
 .DS_Store
+
+# IDE
+.idea/
